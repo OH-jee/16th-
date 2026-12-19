@@ -1,0 +1,299 @@
+# 16th-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy 16th Monthsary, Waf</title>
+<meta name="claude:search" content="A romantic English love page for a 16th monthsary. A big beating 16, a live counter of time together, an envelope that opens to a love letter whose words fade in one by one, and 16 hearts that flip over to reveal reasons for loving her, with sparkles and floating hearts.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:wght@400;500&family=Playfair+Display:ital,wght@1,700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff8fa;--bg2:#ffe3ec;--ink:#4a1226;--muted:#8d4660;--rose:#d6204f;--card:#ffffffb8;--line:#f5c2d2;--paper:#fffaf6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:linear-gradient(180deg,#fffafb,var(--bg) 40%,var(--bg2));color:var(--ink);font-family:Lora,Georgia,serif;line-height:1.7;overflow-x:hidden}
+.heart{position:fixed;bottom:-40px;pointer-events:none;color:var(--rose);z-index:0;opacity:0;animation:rise linear forwards}
+@keyframes rise{0%{transform:translateY(0) rotate(-15deg);opacity:0}12%{opacity:.7}100%{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.p{position:fixed;z-index:5;pointer-events:none;color:var(--rose);animation:fly var(--t,1s) cubic-bezier(.1,.7,.3,1) forwards}
+@keyframes fly{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.3) rotate(var(--r));opacity:0}}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(60% 45% at 10% 6%,#ffd3e3cc,transparent 70%),radial-gradient(55% 40% at 94% 12%,#ffe7d0cc,transparent 70%),radial-gradient(60% 45% at 6% 94%,#ffc8dbaa,transparent 70%),radial-gradient(60% 45% at 96% 90%,#e8d8ffcc,transparent 70%)}
+.bg i{position:absolute;border-radius:50%;filter:blur(38px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,-60px) scale(1.15)}}
+.st{position:absolute;opacity:.5;text-shadow:0 0 8px #fff,0 0 14px #ffc2d4;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12;transform:scale(.6)}50%{opacity:.95;transform:scale(1.15)}}
+.petal{position:fixed;top:-30px;z-index:0;pointer-events:none;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#ff9dbb,#ff5c8a);opacity:0;animation:fall linear forwards}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.75}50%{transform:translate(45px,55vh) rotate(190deg)}100%{transform:translate(-30px,112vh) rotate(380deg);opacity:0}}
+main{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 0}
+.script{font-family:'Dancing Script',cursive;font-weight:600;font-size:clamp(2.8rem,13vw,4.6rem);line-height:1.15;margin:0;color:var(--rose);text-shadow:0 2px 18px #fffffff2,0 0 30px #ffffffb3}
+.big{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(9rem,44vw,17rem);line-height:.85;margin:.05em 0;color:var(--rose);text-shadow:0 8px 40px color-mix(in srgb,var(--rose) 35%,transparent);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.05)}24%{transform:scale(1)}36%{transform:scale(1.035)}48%{transform:scale(1)}}
+.hero .sub{max-width:30ch;margin:1.2em 0 0;color:var(--muted);font-size:1.1rem}
+.big small{display:inline-block;vertical-align:top;font-size:.2em;margin:.3em 0 0 .05em}
+h2{font-family:'Dancing Script',cursive;font-weight:600;font-size:clamp(2rem,7vw,2.6rem);text-align:center;margin:0 0 .6em;color:var(--rose)}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.counter div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 4px;backdrop-filter:blur(6px)}
+.counter b{display:block;font-family:'Playfair Display',serif;font-size:clamp(1.6rem,7vw,2.5rem);color:var(--rose);font-variant-numeric:tabular-nums;line-height:1.1}
+.counter span{font-size:.85rem;color:var(--muted)}
+.note{text-align:center;color:var(--muted);font-size:.95rem;margin:14px 0 0;transition:opacity .4s}
+
+/* envelope */
+.env{position:relative;display:block;margin:34px auto 0;width:min(300px,86%);aspect-ratio:3/2;border:0;padding:0;background:none;cursor:pointer;perspective:900px;transition:transform .3s,opacity .5s}
+.env:hover{transform:translateY(-4px) rotate(-1deg)}
+.env i{position:absolute;display:block}
+.env .bk{inset:0;border-radius:12px;background:var(--bg2);border:2px solid var(--rose)}
+.env .pp{left:7%;right:7%;top:6%;bottom:6%;z-index:2;border-radius:6px;border:1px solid var(--line);background:repeating-linear-gradient(transparent 0 15px,var(--line) 15px 16px) 0 10px/100% 100% var(--paper);transition:transform .9s cubic-bezier(.2,.8,.2,1) .35s}
+.env .fr{inset:0;z-index:3;border-radius:12px;background:color-mix(in srgb,var(--rose) 14%,var(--bg2));clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.env .fl{left:0;right:0;top:0;height:58%;z-index:4;background:color-mix(in srgb,var(--rose) 26%,var(--bg2));clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease,z-index 0s .35s}
+.env .sl{left:50%;top:58%;z-index:5;width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7a9c,#b3123d);color:#fff;font-size:20px;display:grid;place-items:center;transform:translate(-50%,-50%);box-shadow:0 3px 10px rgba(0,0,0,.3);transition:transform .4s,opacity .4s}
+.env.open .fl{transform:rotateX(180deg);z-index:1}
+.env.open .pp{transform:translateY(-64%)}
+.env.open .sl{opacity:0;transform:translate(-50%,-50%) scale(1.8)}
+.env.gone{opacity:0;transform:scale(.86) translateY(-12px)}
+.env:focus-visible,.rs:focus-visible,.go:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+
+/* letter */
+.letter{display:none;position:relative;border:1px solid #f1b9cb;border-radius:16px;padding:36px 26px;font-size:1.05rem;scroll-margin-top:24px;
+  background:radial-gradient(circle at 10% 12%,#ffc8d8 0 2px,transparent 3px),radial-gradient(circle at 90% 26%,#ffdcae 0 2px,transparent 3px),radial-gradient(circle at 14% 74%,#ffdcae 0 2px,transparent 3px),radial-gradient(circle at 86% 88%,#ffc8d8 0 2px,transparent 3px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff8fb0' fill-opacity='.13' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") center 55%/80% no-repeat,radial-gradient(120% 70% at 50% 0%,#fff,transparent 70%),linear-gradient(180deg,#fffdfa,#fff0f4);
+  box-shadow:inset 0 0 0 8px #fffdfb,inset 0 0 0 9px #f6c6d5,0 0 0 10px #ffffff59,0 24px 60px rgba(214,32,79,.22)}
+.letter::before,.letter::after{content:"";position:absolute;top:-12px;width:92px;height:26px;background:repeating-linear-gradient(45deg,#ffc2d4d9 0 8px,#fff0f4d9 8px 16px);box-shadow:0 2px 6px rgba(0,0,0,.1)}
+.letter::before{left:-14px;transform:rotate(-28deg)}
+.letter::after{right:-14px;transform:rotate(28deg)}
+.letter.on{display:block;animation:paper .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes paper{from{opacity:0;transform:translateY(50px) scale(.95)}to{opacity:1;transform:none}}
+.letter p{margin:0 0 1.1em}
+.letter p:first-child{font:600 2rem/1.3 'Dancing Script',cursive;color:var(--rose)}
+.letter p:last-child{margin:0;font-style:italic;color:var(--rose)}
+.w{display:inline-block;opacity:0}
+.letter.reveal .w{animation:wi .9s ease forwards;animation-delay:var(--d)}
+@keyframes wi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.letter.all .w{animation:none;opacity:1}
+
+/* 16 reasons */
+.prog{height:6px;max-width:320px;margin:14px auto 0;border-radius:99px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--rose);border-radius:99px;transition:width .6s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.rs{position:relative;height:128px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;perspective:700px;-webkit-tap-highlight-color:transparent}
+.rs .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.9,.25,1.15)}
+.rs.on .in{transform:rotateY(180deg)}
+.rs:not(.on):hover .in{transform:translateY(-3px)}
+.rs .f,.rs .b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;padding:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.rs .f{background:var(--card);border:1px solid var(--line);color:var(--muted)}
+.rs .f b{font-size:2rem;color:var(--rose);line-height:1.1}
+.rs .b{transform:rotateY(180deg);background:linear-gradient(145deg,#e11d48,#9f1239);color:#fff;font-size:.95rem;line-height:1.4;text-align:center;box-shadow:0 8px 24px rgba(159,18,57,.35)}
+.done{text-align:center;color:var(--rose);font:600 1.7rem 'Dancing Script',cursive;min-height:2em;margin-top:18px}
+.done.on{animation:pop 1s}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.12)}100%{transform:none;opacity:1}}
+.end{position:relative;text-align:center;padding-bottom:70px}
+.end::before{content:"";position:absolute;left:50%;top:0;width:min(560px,140%);aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,#ff9dbb66,transparent 65%);z-index:-1;pointer-events:none}
+.hrt{width:130px;height:130px;display:block;margin:0 auto;filter:drop-shadow(0 8px 24px #d6204f88);animation:beat 1.6s ease-in-out infinite}
+.fin{font:600 clamp(1.6rem,6.5vw,2.2rem)/1.35 'Dancing Script',cursive;color:var(--rose);max-width:21ch;margin:.6em auto 1.1em;text-shadow:0 2px 14px #fff}
+.nx{display:none;max-width:340px;margin:30px auto 0;padding:22px 18px;border:1px solid #f1b9cb;border-radius:18px;background:linear-gradient(180deg,#fffdfa,#fff0f4);box-shadow:inset 0 0 0 6px #fffdfb,inset 0 0 0 7px #f6c6d5,0 16px 40px rgba(214,32,79,.2)}
+.nx.on{display:block;animation:paper .9s cubic-bezier(.2,.8,.2,1)}
+.nx small{display:block;color:var(--muted);font-size:1rem}
+.nx b{display:block;font:italic 700 3.6rem/1.15 'Playfair Display',serif;color:var(--rose)}
+.cf{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:cfall linear forwards}
+@keyframes cfall{to{transform:translate(var(--dx),112vh) rotate(var(--r))}}
+.go{background:var(--rose);color:#fff;border:0;border-radius:999px;padding:14px 30px;font:600 1.5rem 'Dancing Script',cursive;cursor:pointer;box-shadow:0 8px 24px color-mix(in srgb,var(--rose) 40%,transparent)}
+.go:active{transform:scale(.96)}
+footer{padding:20px 0 40px;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.big{animation:none}.heart,.p,.petal,.cf{display:none}.hrt{animation:none}.bg i,.st{animation:none}html{scroll-behavior:auto}.w{animation:none!important;opacity:1!important}.rs .in,.env .pp,.env .fl{transition-duration:.01s}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i style="left:-8%;top:6%;width:300px;height:300px;background:#ffb3cc"></i><i style="right:-10%;top:18%;width:340px;height:340px;background:#ffd9b8;animation-delay:-6s"></i><i style="left:20%;top:50%;width:280px;height:280px;background:#f2c4ff;animation-delay:-11s"></i><i style="right:6%;top:70%;width:320px;height:320px;background:#ffb8d2;animation-delay:-3s"></i><i style="left:-12%;bottom:-6%;width:360px;height:360px;background:#ffc6d9;animation-delay:-9s"></i><i style="right:28%;top:-8%;width:240px;height:240px;background:#ffe3f0;animation-delay:-14s"></i></div>
+<main>
+<section class="hero">
+  <p class="script">Happy</p>
+  <div class="big" aria-label="16th">16<small>th</small></div>
+  <p class="script">Monthsary, Waf</p>
+  <p class="sub">I made something for you. Keep scrolling.</p>
+</section>
+
+<section>
+  <h2 id="cdh">Counting down to our 17th monthsary</h2>
+  <div class="counter">
+    <div><b id="d">0</b><span>days</span></div>
+    <div><b id="h">0</b><span id="hl">hours</span></div>
+    <div><b id="m">0</b><span>minutes</span></div>
+    <div><b id="s">0</b><span>seconds</span></div>
+  </div>
+  <p class="note">Every second gets us closer.</p>
+</section>
+
+<section>
+  <h2>I wrote you a letter</h2>
+  <button class="env" id="env" aria-label="Open the letter"><i class="bk"></i><i class="pp"></i><i class="fr"></i><i class="fl"></i><i class="sl">♥</i></button>
+  <p class="note" id="hint">Tap the envelope</p>
+  <div class="letter" id="letter" role="region" aria-label="Love letter"></div>
+</section>
+
+<section>
+  <h2>16 reasons I love you</h2>
+  <div class="prog"><i id="bar"></i></div>
+  <p class="note" id="cnt">Tap every heart</p>
+  <div class="grid" id="grid"></div>
+  <div class="done" id="done"></div>
+</section>
+
+<section class="end">
+  <svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fb0"/><stop offset="1" stop-color="#d6204f"/></linearGradient></defs><path fill="url(#hg)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/><ellipse cx="7.6" cy="7.2" rx="2" ry="1.1" fill="#fff" fill-opacity=".45" transform="rotate(-35 7.6 7.2)"/></svg>
+  <p class="fin">Here's to more months, more memories, more growth, and more years together.</p>
+  <button class="go" id="go">Tap me</button>
+  <div class="nx" id="nx" aria-live="polite"></div>
+</section>
+<footer>It’s still you, Waf. It’s always been you.</footer>
+</main>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function heart(big){
+    if(reduce)return;
+    var e=document.createElement("span");
+    e.className="heart";
+    e.textContent=["♥","❤","♡","💗"][Math.floor(Math.random()*4)];
+    e.style.left=Math.random()*100+"vw";
+    e.style.fontSize=(big?18+Math.random()*30:12+Math.random()*20)+"px";
+    e.style.animationDuration=(big?3+Math.random()*2:7+Math.random()*6)+"s";
+    document.body.appendChild(e);
+    setTimeout(function(){e.remove()},13000);
+  }
+  setInterval(heart,900);
+  function burst(n){for(var i=0;i<n;i++)setTimeout(function(){heart(true)},i*60)}
+
+  function spark(x,y,n){
+    if(reduce)return;
+    for(var i=0;i<n;i++){
+      var e=document.createElement("span"),a=Math.random()*6.283,d=50+Math.random()*120;
+      e.className="p";
+      e.textContent=["♥","✦","♡","✧"][i%4];
+      e.style.cssText="left:"+x+"px;top:"+y+"px;font-size:"+(10+Math.random()*16)+"px;--dx:"+(Math.cos(a)*d)+"px;--dy:"+(Math.sin(a)*d-30)+"px;--r:"+(Math.random()*120-60)+"deg;--t:"+(.8+Math.random()*.7)+"s";
+      e.addEventListener("animationend",function(){this.remove()});
+      document.body.appendChild(e);
+    }
+  }
+  function centre(el,n){var r=el.getBoundingClientRect();spark(r.left+r.width/2,r.top+r.height/2,n)}
+  function fireworks(){
+    if(reduce)return;
+    for(var i=0;i<6;i++)(function(i){setTimeout(function(){spark(innerWidth*(.15+Math.random()*.7),innerHeight*(.15+Math.random()*.45),24)},i*450)})(i);
+  }
+  function confetti(n){
+    if(reduce)return;
+    var c=["#ff5c8a","#ffb3cc","#f2b45e","#d6204f","#ff8fb0","#c9a7ff"];
+    for(var i=0;i<n;i++){
+      var e=document.createElement("span");
+      e.className="cf";
+      e.style.cssText="left:"+Math.random()*100+"vw;width:"+(6+Math.random()*6)+"px;height:"+(10+Math.random()*8)+"px;background:"+c[i%c.length]+";border-radius:2px;--dx:"+(Math.random()*160-80)+"px;--r:"+(Math.random()*900-450)+"deg;animation-duration:"+(3+Math.random()*2.5)+"s;animation-delay:"+(Math.random()*1.2)+"s";
+      e.addEventListener("animationend",function(){this.remove()});
+      document.body.appendChild(e);
+    }
+  }
+
+  var bg=document.querySelector(".bg");
+  for(var k=0;k<28;k++){
+    var st=document.createElement("span");
+    st.className="st";st.textContent="✦";
+    st.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;font-size:"+(8+Math.random()*14)+"px;color:"+(k%2?"#f2b45e":"#ff7aa2")+";animation-delay:-"+(Math.random()*4)+"s;animation-duration:"+(2.5+Math.random()*3)+"s";
+    bg.appendChild(st);
+  }
+  function petal(){
+    if(reduce)return;
+    var e=document.createElement("span"),s=.7+Math.random()*.9;
+    e.className="petal";
+    e.style.cssText="left:"+Math.random()*100+"vw;width:"+(14*s)+"px;height:"+(18*s)+"px;animation-duration:"+(9+Math.random()*7)+"s";
+    e.addEventListener("animationend",function(){this.remove()});
+    document.body.appendChild(e);
+  }
+  setInterval(petal,1400);
+
+  var start=new Date(2025,7,19,0,0,0);
+  function tick(){
+    var now=new Date(),n=(now.getFullYear()-2025)*12+now.getMonth()-7-(now.getDate()<19?1:0),k=n+1,suf=(k%100>10&&k%100<14)?"th":({1:"st",2:"nd",3:"rd"}[k%10]||"th"),next=new Date(2025,7+n+1,19),rem=Math.max(0,Math.floor((next-now)/1000)),days=Math.floor(rem/86400),p2=function(x){return("0"+x).slice(-2)};
+    $("cdh").textContent="Counting down to our "+k+suf+" monthsary";
+    $("d").textContent=days;
+    $("h").textContent=p2(Math.floor(rem%86400/3600));
+    $("m").textContent=p2(Math.floor(rem%3600/60));
+    $("s").textContent=p2(rem%60);
+  }
+  tick();setInterval(tick,1000);
+
+  /* the letter */
+  var text=["Happy 16th Monthsary, my love, Waf! ❤️","16 months na tayo, and I'm genuinely grateful na umabot tayo sa ganitong point. We've been through different kinds of days, may times na masaya tayo, may times na hindi tayo nagkakaintindihan, may misunderstandings, arguments, and moments na pareho tayong napapagod. But despite all of that, I'm still here, choosing you and choosing us every single day.","I know I'm not a perfect boyfriend. I still have a lot of things to learn, improve, and change about myself. There are times na nagkukulang ako, may mga bagay akong hindi agad naiintindihan, and sometimes I fail to give you the love and understanding that you deserve. But please know that I'm always trying to become a better person, not just for myself, but also for the relationship that we're building together.","I want you to know na hindi lang kita mahal kapag masaya ang lahat. I want to love you even on your difficult days, especially when you're tired, stressed, sad, or when you feel like the world is too heavy for you. You don't always have to be strong around me. You can rest, you can be vulnerable, and you can tell me what's bothering you. I want to be someone you can feel safe with.","I don't want us to be just a couple who stays together because everything feels good. I want us to become two people who are willing to understand each other, grow together, and work things out even when things get difficult. I want to experience life with you, achieve our dreams together, and build the future we've always talked about.","Thank you for staying, for loving me, for being patient with me, and for allowing me to be part of your life. I hope that as the months pass, you never forget how much you mean to me.","16 months down, and I still want a lifetime with you. Hindi ko man maipapangako na magiging perfect ang lahat, pero I can promise you that I'll keep learning how to love you better. I want to be your partner, your safe place, your biggest supporter, and the person who will always remind you that you don't have to face everything alone.","I love you so much, my Waf. Happy 16th monthsary, my beautiful girl! Here's to more months, more memories, more growth, and more years together.","It's still you, it's always been you, and it's still you that I want in every version of my future. ❤️"];
+
+  var L=$("letter"),env=$("env"),delay=700;
+  text.forEach(function(t){
+    var p=document.createElement("p");
+    t.split(" ").forEach(function(w){
+      var s=document.createElement("span");
+      s.className="w";s.textContent=w;s.style.setProperty("--d",delay+"ms");
+      delay+=26;p.append(s," ");
+    });
+    delay+=300;
+    L.appendChild(p);
+  });
+  L.addEventListener("click",function(){L.classList.add("all")});
+
+  env.addEventListener("click",function(){
+    if(env.classList.contains("open"))return;
+    env.classList.add("open");
+    $("hint").style.opacity=0;
+    centre(env,20);
+    setTimeout(function(){centre(env,24);burst(14);env.classList.add("gone")},1100);
+    setTimeout(function(){
+      env.style.display="none";$("hint").style.display="none";
+      L.classList.add("on","reveal");
+      L.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+    },1600);
+  });
+
+  /* 16 reasons */
+  var reasons=["Your smile makes my day.","Ang saya mong kausap.","You make me laugh kahit bad mood ako.","I love your laugh.","Your hugs are the best.","Ang cute mo kapag nagtatampo.","You care about me, kahit pagod ka na.","I can be myself with you.","Kahit simpleng araw, masaya basta kasama ka.","You always listen to me.","You’re kind to everyone.","You cheer me on, always.","Ikaw lagi ang gusto kong kasama.","I like even your small habits.","You make me want to be better.","Kasi ikaw si Waf. Yun lang."];
+  var opened=0,grid=$("grid");
+  reasons.forEach(function(r,i){
+    var b=document.createElement("button");
+    b.className="rs";
+    b.setAttribute("aria-label","Reason "+(i+1));
+    b.innerHTML='<span class="in"><span class="f"><b>♥</b>'+(i+1)+'</span><span class="b"></span></span>';
+    b.querySelector(".b").textContent=r;
+    b.addEventListener("click",function(){
+      if(b.classList.contains("on"))return;
+      b.classList.add("on");b.setAttribute("aria-label",r);
+      opened++;
+      $("bar").style.width=(opened/reasons.length*100)+"%";
+      $("cnt").textContent=opened+" of "+reasons.length+" opened";
+      setTimeout(function(){centre(b,12)},380);
+      if(opened===reasons.length){
+        setTimeout(function(){
+          var d=$("done");d.textContent="That’s 16, pero marami pa ’yan ♥";d.classList.add("on");
+          burst(36);centre(d,30);
+        },900);
+      }
+    });
+    grid.appendChild(b);
+  });
+
+  $("go").addEventListener("click",function(){
+    this.textContent="I love you so much, Waf ♥";
+    burst(45);centre(this,28);fireworks();confetti(70);
+    var nx=$("nx");
+    if(!nx.classList.contains("on")){
+      var now=new Date(),n=(now.getFullYear()-2025)*12+now.getMonth()-7-(now.getDate()<19?1:0),
+          next=new Date(2025,7+n+1,19),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),
+          days=Math.floor((next-now)/864e5),k=n+1,
+          suf=(k%100>10&&k%100<14)?"th":({1:"st",2:"nd",3:"rd"}[k%10]||"th");
+      nx.innerHTML="<small>Next up: our "+k+suf+" monthsary</small><b>"+days+"</b><small>"+(days===1?"day":"days")+" to go</small>";
+      nx.classList.add("on");
+      setTimeout(function(){nx.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"})},600);
+    }
+  });
+})();
+</script>
+</body>
+</html>
